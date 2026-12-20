@@ -1,4 +1,6 @@
-# HarmonyEmulator
+# Social Harmony 
+
+## this is a fork of HarmonyEmulator, with a focus on the bare-metal port achieved on orange pi 5 plus (rk3588) on 12/19/26. 
 
 An emulator for **HarmonyOS 7 (`7.0.0.107`)**—powered by **Linux 6.6** and open-source **QEMU (`arm64_virt`)**—paired with a standalone management service, **`HarmonyEmulatorDashboard`**. It supports one-click deployment on both **macOS arm64 (Apple Silicon HVF)** and **Linux arm64 (KVM)** platforms. It features a real-time interactive Web console and a standard **MCP (Streamable HTTP)** interface, enabling direct integration with AI coding agents like **Fancy, Claude, or Cursor** for automated, device-level debugging.
 
